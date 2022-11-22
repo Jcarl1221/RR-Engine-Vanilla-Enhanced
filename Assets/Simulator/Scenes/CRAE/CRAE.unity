@@ -92060,7 +92060,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.size
-      value: 8
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[3].allCostumes.Array.size
@@ -92084,7 +92084,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.size
-      value: 4
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[9].allCostumes.Array.size
@@ -92645,7 +92645,7 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[1].allCostumes.Array.data[5].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 23f24b88eb40ad141a55e85a916927f5, type: 3}
+      objectReference: {fileID: 21300000, guid: e33fd2954bda28344949dddee14956d8, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[1].allCostumes.Array.data[5].costumeName
       value: Pre-CU Cosmeticless
@@ -92717,10 +92717,10 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[2].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: acd4fe9ff0f56cd4cac02b49d97b67cc, type: 3}
+      objectReference: {fileID: 21300000, guid: 6b12a82617980654dab90f6200fdf5c8, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[2].costumeName
-      value: Modern CU Cosmeticless
+      value: Plastic Chuck
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[2].costumeType
@@ -92733,10 +92733,10 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[3].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 33ef6936d7f7ebb4f8461a9532aad7a6, type: 3}
+      objectReference: {fileID: 21300000, guid: 6b12a82617980654dab90f6200fdf5c8, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[3].costumeName
-      value: Modern CU Mech
+      value: Macsway Chuck
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[3].costumeType
@@ -92752,11 +92752,11 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: acd4fe9ff0f56cd4cac02b49d97b67cc, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[4].costumeName
-      value: CU No Cosmetics
+      value: Modern CU Cosmeticless
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[4].costumeType
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[5].costumeDesc
@@ -92765,14 +92765,14 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[5].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 80dadfb3527fa384cb788e2cfdaf06b8, type: 3}
+      objectReference: {fileID: 21300000, guid: 33ef6936d7f7ebb4f8461a9532aad7a6, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[5].costumeName
-      value: CU Mech
+      value: Modern CU Mech
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[5].costumeType
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[6].costumeDesc
@@ -92781,10 +92781,10 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[6].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 266753884e2ec2d42ad65dd3c8f596c8, type: 3}
+      objectReference: {fileID: 21300000, guid: acd4fe9ff0f56cd4cac02b49d97b67cc, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[6].costumeName
-      value: Cosmeticless
+      value: Plastic Cosmeticless
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[6].costumeType
@@ -92797,10 +92797,34 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[7].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 6b12a82617980654dab90f6200fdf5c8, type: 3}
+      objectReference: {fileID: 21300000, guid: acd4fe9ff0f56cd4cac02b49d97b67cc, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[7].costumeName
-      value: Mech
+      value: CU No Cosmetics
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[7].costumeType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[8].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 80dadfb3527fa384cb788e2cfdaf06b8, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[8].costumeName
+      value: CU Mech
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[8].costumeType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[9].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 266753884e2ec2d42ad65dd3c8f596c8, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[9].costumeName
+      value: Cosmeticless
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[3].allCostumes.Array.data[0].costumeDesc
@@ -93264,26 +93288,26 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[0].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 81c624d33f6910641957347098212c7a, type: 3}
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[0].costumeName
-      value: White Drum Mech
+      value: White Drum Default
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[1].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 5b3e5614fed340a48bee368eb7b09079, type: 3}
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[1].costumeName
-      value: Orange Drum Mech
+      value: White Drum Cosmeticless
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[2].costumeIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 8ae5cbef25e555f4397273e9d0ebbf9e, type: 3}
+      objectReference: {fileID: 21300000, guid: 81c624d33f6910641957347098212c7a, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[2].costumeName
-      value: Blue Drum Mech
+      value: White Drum Mech
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[3].costumeIcon
@@ -93291,7 +93315,55 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[8].allCostumes.Array.data[3].costumeName
-      value: Mech
+      value: Orange Drum Default
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[4].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[4].costumeName
+      value: Orange Drum Cosmeticless
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[5].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 5b3e5614fed340a48bee368eb7b09079, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[5].costumeName
+      value: Orange Drum Mech
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[6].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[6].costumeName
+      value: Blue Drum Default
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[7].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[7].costumeName
+      value: Blue Drum Cosmeticless
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[8].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 8ae5cbef25e555f4397273e9d0ebbf9e, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[8].costumeName
+      value: Blue Drum Mech
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[9].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[9].costumeName
+      value: Default
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[9].allCostumes.Array.data[0].costumeIcon
@@ -93308,6 +93380,14 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[10].allCostumes.Array.data[0].costumeName
       value: Default
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[10].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6b12a82617980654dab90f6200fdf5c8, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[2].allCostumes.Array.data[10].costumeName
+      value: Mech
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[3].allCostumes.Array.data[10].costumeDesc
@@ -93334,6 +93414,46 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[3].allCostumes.Array.data[11].costumeName
       value: Kentucky
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[10].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[10].costumeName
+      value: Cosmeticless
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[11].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[11].costumeName
+      value: Mech
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[12].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[12].costumeName
+      value: Modern Default
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[13].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[13].costumeName
+      value: Modern Cosmeticless
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[14].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: 6d65f2620d749a8489aa69dc8304f659, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[8].allCostumes.Array.data[14].costumeName
+      value: Modern Mech
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[0].allCostumes.Array.data[0].yearOfCostume
