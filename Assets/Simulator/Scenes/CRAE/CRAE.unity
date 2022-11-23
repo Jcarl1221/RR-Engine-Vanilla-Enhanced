@@ -96593,15 +96593,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422191, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: recordingGroups.Array.data[0].inputNames.Array.data[19].name
-      value: Head Tilt
+      value: Puppet Tilt
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422191, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: recordingGroups.Array.data[0].inputNames.Array.data[20].name
-      value: Mouth 2
+      value: Puppet Mouth
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422191, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: recordingGroups.Array.data[0].inputNames.Array.data[21].name
-      value: Eyebrow
+      value: Puppet Eyebrow
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422191, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: recordingGroups.Array.data[0].inputNames.Array.data[22].name
