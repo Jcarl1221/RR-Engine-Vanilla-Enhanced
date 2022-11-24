@@ -92828,7 +92828,7 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: acd4fe9ff0f56cd4cac02b49d97b67cc, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[7].costumeName
-      value: CU No Cosmetics
+      value: CU Cosmeticless
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[7].costumeType
