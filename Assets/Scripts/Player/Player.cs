@@ -111,6 +111,9 @@ public class Player : MonoBehaviour
     public GameObject pauseMenu;
     public bool canPause = true;
 
+    [Header("TestIsNew")]
+    public KeyBindGroups[] keyBinder;
+
     //Other
     CharacterController CharCont;
     Vector3 moveDirection = Vector3.zero;
@@ -913,4 +916,11 @@ public class CharacterItems
     public string itemName;
     public Sprite icon;
     public string unlockString;
+}
+
+[System.Serializable]
+public class KeyBindGroups
+{
+    public string presetName;
+    public string[] keyBinds;
 }

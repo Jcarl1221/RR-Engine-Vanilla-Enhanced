@@ -1210,6 +1210,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
@@ -4723,6 +4724,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 10
   m_TargetDisplay: 0
@@ -6912,6 +6914,7 @@ MonoBehaviour:
   taaMotionVectorRejection: 0.183
   taaAntiHistoryRinging: 1
   taaBaseBlendFactor: 0.875
+  taaJitterScale: 1
   physicalParameters:
     m_Iso: 200
     m_ShutterSpeed: 0.005
@@ -7499,6 +7502,9 @@ MonoBehaviour:
   prizeDeleteItem: {fileID: 2127233510693113970}
   pauseMenu: {fileID: 7721184935988952501}
   canPause: 1
+  keyBinder:
+  - presetName: 
+    keyBinds: []
   JumpBool: 0
   holdingRotation: {x: 0, y: 0}
   controlType: 0
@@ -7861,6 +7867,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
@@ -14740,6 +14747,7 @@ MonoBehaviour:
   taaMotionVectorRejection: 0
   taaAntiHistoryRinging: 0
   taaBaseBlendFactor: 0.875
+  taaJitterScale: 1
   physicalParameters:
     m_Iso: 200
     m_ShutterSpeed: 0.005
@@ -17067,6 +17075,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 1719363347
   m_SortingOrder: 2
   m_TargetDisplay: 0
@@ -17200,6 +17209,7 @@ MonoBehaviour:
   m_TrackedDeviceOrientationAction: {fileID: 1025543830046995696, guid: ca9f5fa95ffab41fb9a615ab714db018, type: 3}
   m_DeselectOnBackgroundClick: 1
   m_PointerBehavior: 0
+  m_CursorLockBehavior: 0
 --- !u!1 &8604905386284411027
 GameObject:
   m_ObjectHideFlags: 0
@@ -18120,6 +18130,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 2
     m_TransformParent: {fileID: 3852793578409061699}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 78b34c0d245b4b543b90c36920661eda, type: 3}
@@ -18199,6 +18210,7 @@ PrefabInstance:
       value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_AddedGameObjects: []
   m_SourcePrefab: {fileID: 100100000, guid: 78b34c0d245b4b543b90c36920661eda, type: 3}
 --- !u!137 &564615624741731028 stripped
 SkinnedMeshRenderer:
@@ -18283,6 +18295,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 2
     m_TransformParent: {fileID: 3248424146974195029}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 2dddf4bed1508cb43ba529c15506ebe4, type: 3}
@@ -18354,6 +18367,7 @@ PrefabInstance:
       value: 13
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_AddedGameObjects: []
   m_SourcePrefab: {fileID: 100100000, guid: 2dddf4bed1508cb43ba529c15506ebe4, type: 3}
 --- !u!4 &2378046378113722991 stripped
 Transform:
@@ -18370,6 +18384,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 2
     m_TransformParent: {fileID: 3865663246761593480}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 2dddf4bed1508cb43ba529c15506ebe4, type: 3}
@@ -18441,6 +18456,7 @@ PrefabInstance:
       value: 13
       objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_AddedGameObjects: []
   m_SourcePrefab: {fileID: 100100000, guid: 2dddf4bed1508cb43ba529c15506ebe4, type: 3}
 --- !u!23 &5553020896396199771 stripped
 MeshRenderer:
