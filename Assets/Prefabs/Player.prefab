@@ -7512,9 +7512,22 @@ MonoBehaviour:
     - action: Jump
       keyPress: 32
     - action: Crouch
-      keyPress: 0
-    - action: UnPause
-      keyPress: 0
+      keyPress: 306
+    - action: Flashlight
+      keyPress: 101
+    - action: Sprint
+      keyPress: 304
+    - action: CamZoom
+      keyPress: 308
+    - action: Up
+      keyPress: 119
+    - action: Down
+      keyPress: 115
+    - action: Right
+      keyPress: 100
+    - action: Left
+      keyPress: 97
+  preNum: 0
   JumpBool: 0
   holdingRotation: {x: 0, y: 0}
   controlType: 0

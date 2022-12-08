@@ -350,7 +350,7 @@ public class Player : MonoBehaviour
         else
         {
             //UnPause
-            if (Input.GetKeyDown(KeyCode.Escape) && controlType == ControllerType.keyboard)
+            if (Input.GetKeyDown(keyBinder[preNum].keyBinds[1].keyPress) && controlType == ControllerType.keyboard)
             {
                 if (pauseMenu.activeSelf)
                 {
@@ -405,11 +405,11 @@ public class Player : MonoBehaviour
 
                     //Volume
                     float nowSpeed = 0.3f;
-                    if ((Input.GetKey(KeyCode.LeftShift) && controlType == ControllerType.keyboard) || (runGamepad && controlType == ControllerType.gamepad))
+                    if ((Input.GetKey(keyBinder[preNum].keyBinds[5].keyPress) && controlType == ControllerType.keyboard) || (runGamepad && controlType == ControllerType.gamepad))
                     {
                         nowSpeed = .7f;
                     }
-                    if ((Input.GetKey(KeyCode.LeftControl) && enableCrouch && controlType == ControllerType.keyboard) || (crouchGamepad && enableCrouch && controlType == ControllerType.gamepad))
+                    if ((Input.GetKey(keyBinder[preNum].keyBinds[3].keyPress) && enableCrouch && controlType == ControllerType.keyboard) || (crouchGamepad && enableCrouch && controlType == ControllerType.gamepad))
                     {
                         nowSpeed = .2f;
                     }
@@ -506,7 +506,7 @@ public class Player : MonoBehaviour
             moveDirection = this.transform.position;
         }
         float nowSpeed = baseSpeed;
-        if (((Input.GetKey(KeyCode.LeftShift) && controlType == ControllerType.keyboard) || (runGamepad && controlType == ControllerType.gamepad)) || sprint && !crouchBool)
+        if (((Input.GetKey(keyBinder[preNum].keyBinds[5].keyPress) && controlType == ControllerType.keyboard) || (runGamepad && controlType == ControllerType.gamepad)) || sprint && !crouchBool)
         {
             nowSpeed = sprintSpeed;
             _animator.SetBool("Sprint", true);
@@ -622,7 +622,7 @@ public class Player : MonoBehaviour
 
     void FlashlightCheck()
     {
-        if ((Input.GetKeyDown(KeyCode.E) && controlType == ControllerType.keyboard) || (flashGamepad && controlType == ControllerType.gamepad) || flashState == 1)
+        if ((Input.GetKeyDown(keyBinder[preNum].keyBinds[4].keyPress) && controlType == ControllerType.keyboard) || (flashGamepad && controlType == ControllerType.gamepad) || flashState == 1)
         {
             flashGamepad = false;
             flashlight.SetActive(!flashlight.activeSelf);
@@ -668,7 +668,7 @@ public class Player : MonoBehaviour
     {
         if (CharCont.isGrounded)
         {
-            if ((Input.GetKey(KeyCode.LeftControl) != crouchBool && controlType == ControllerType.keyboard) || (crouchGamepad != crouchBool && controlType == ControllerType.gamepad))
+            if ((Input.GetKey(keyBinder[preNum].keyBinds[3].keyPress) != crouchBool && controlType == ControllerType.keyboard) || (crouchGamepad != crouchBool && controlType == ControllerType.gamepad))
             {
                 crouchBool = !crouchBool;
                 if (!crouchBool)
