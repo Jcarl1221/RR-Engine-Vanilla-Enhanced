@@ -304,7 +304,7 @@ public class Player : MonoBehaviour
         if (playerState != PlayerState.frozenBody && playerState != PlayerState.frozenAll && playerState != PlayerState.frozenAllUnlock)
         {
             //Item Wheel
-            if (Input.GetKeyDown(KeyCode.Z) && controlType == ControllerType.keyboard)
+            if (Input.GetKeyDown(keyBinder[0].keyBinds[0].keyPress) && controlType == ControllerType.keyboard)
             {
                 OpenItemWheel();
             }
@@ -314,7 +314,7 @@ public class Player : MonoBehaviour
             }
 
             //Pause
-            if (Input.GetKeyDown(KeyCode.Escape) && controlType == ControllerType.keyboard && canPause)
+            if (Input.GetKeyDown(keyBinder[0].keyBinds[1].keyPress) && controlType == ControllerType.keyboard && canPause)
             {
                 pauseMenu.SetActive(true);
                 playerState = PlayerState.frozenAllUnlock;
@@ -323,7 +323,7 @@ public class Player : MonoBehaviour
             //Jump
             if (!isVR)
             {
-                if (enableJump && ((Input.GetKey(KeyCode.Space) && controlType == ControllerType.keyboard) || (jumpGamepad && controlType == ControllerType.gamepad)))
+                if (enableJump && ((Input.GetKey(keyBinder[0].keyBinds[2].keyPress) && controlType == ControllerType.keyboard) || (jumpGamepad && controlType == ControllerType.gamepad)))
                 {
                     JumpBool++;
                     UncrouchCheck();
@@ -921,7 +921,7 @@ public class CharacterItems
 public class KeyBinds
 {
     public string action;
-    public string keyPress;
+    public KeyCode keyPress;
 }
 [System.Serializable]
 public class KeyBindGroups
