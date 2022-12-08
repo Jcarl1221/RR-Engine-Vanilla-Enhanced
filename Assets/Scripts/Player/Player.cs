@@ -917,10 +917,15 @@ public class CharacterItems
     public Sprite icon;
     public string unlockString;
 }
-
+[System.Serializable]
+public class KeyBinds
+{
+    public string action;
+    public string keyPress;
+}
 [System.Serializable]
 public class KeyBindGroups
 {
     public string presetName;
-    public string[] keyBinds;
+    public KeyBinds[] keyBinds;
 }

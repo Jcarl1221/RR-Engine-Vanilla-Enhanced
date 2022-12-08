@@ -7503,8 +7503,16 @@ MonoBehaviour:
   pauseMenu: {fileID: 7721184935988952501}
   canPause: 1
   keyBinder:
-  - presetName: 
-    keyBinds: []
+  - presetName: Default
+    keyBinds:
+    - action: 
+      keyPress: 
+    - action: 
+      keyPress: 
+    - action: 
+      keyPress: 
+    - action: 
+      keyPress: 
   JumpBool: 0
   holdingRotation: {x: 0, y: 0}
   controlType: 0
