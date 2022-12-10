@@ -91687,7 +91687,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.size
-      value: 11
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: speakerL.Array.data[0]
@@ -91835,6 +91835,10 @@ PrefabInstance:
       objectReference: {fileID: 21300000, guid: a7aabed5e212e9e4d8bc4f246abad9b5, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[10].icon
+      value: 
+      objectReference: {fileID: 21300000, guid: a7aabed5e212e9e4d8bc4f246abad9b5, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[11].icon
       value: 
       objectReference: {fileID: 21300000, guid: a7aabed5e212e9e4d8bc4f246abad9b5, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
@@ -92139,6 +92143,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1778386567423212429, guid: 785a0d822abd5a64a842cde3dca0fad0, type: 3}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[11].characterName
+      value: Munch Jr
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[11].mainCharacter
+      value: 
+      objectReference: {fileID: 1778386567423212429, guid: 7a813cd8c08431449961f2bfef9e5811, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: stages.Array.data[1].lightValves.Array.size
       value: 0
       objectReference: {fileID: 0}
@@ -92264,7 +92276,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: stages.Array.data[0].stageCharacters.Array.size
-      value: 9
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: stages.Array.data[1].stageCharacters.Array.size
@@ -92300,6 +92312,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[10].allCostumes.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[11].allCostumes.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
@@ -93554,6 +93570,14 @@ PrefabInstance:
       value: Default
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[11].allCostumes.Array.data[0].costumeIcon
+      value: 
+      objectReference: {fileID: 21300000, guid: aa3518f0b81ad5143aa1685b6083c76b, type: 3}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[11].allCostumes.Array.data[0].costumeName
+      value: Munch Jr Test
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[2].allCostumes.Array.data[10].costumeIcon
       value: 
       objectReference: {fileID: 21300000, guid: 6b12a82617980654dab90f6200fdf5c8, type: 3}
@@ -93884,6 +93908,10 @@ PrefabInstance:
       value: CU Flower
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: stages.Array.data[0].stageCharacters.Array.data[9].characterName
+      value: Munch Jr
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: stages.Array.data[1].stageCharacters.Array.data[0].characterName
       value: Helen Henny
       objectReference: {fileID: 0}
@@ -94108,6 +94136,10 @@ PrefabInstance:
       value: N/A
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: characters.Array.data[11].allCostumes.Array.data[0].yearOfCostume
+      value: N/A
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: characters.Array.data[3].allCostumes.Array.data[10].yearOfCostume
       value: ???
       objectReference: {fileID: 0}
@@ -94266,6 +94298,18 @@ PrefabInstance:
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: stages.Array.data[0].stageCharacters.Array.data[8].characterRot.y
       value: 47.968
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: stages.Array.data[0].stageCharacters.Array.data[9].characterPos.x
+      value: 2.536167
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: stages.Array.data[0].stageCharacters.Array.data[9].characterPos.y
+      value: 0.732281
+      objectReference: {fileID: 0}
+    - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+      propertyPath: stages.Array.data[0].stageCharacters.Array.data[9].characterPos.z
+      value: 3.816075
       objectReference: {fileID: 0}
     - target: {fileID: 5215550095897422190, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
       propertyPath: stages.Array.data[1].stageCharacters.Array.data[0].characterPos.x
