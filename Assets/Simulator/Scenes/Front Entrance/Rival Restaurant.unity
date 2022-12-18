@@ -38013,6 +38013,7 @@ MonoBehaviour:
       price: 640
       skins:
       - Default
+      - More Wiggle
       attributes:
       - Scale
     - name: Cyberamic Chuck
