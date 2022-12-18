@@ -30464,6 +30464,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8035857614479882688, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.02326
+      objectReference: {fileID: 0}
+    - target: {fileID: -8035857614479882688, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00844
+      objectReference: {fileID: 0}
+    - target: {fileID: -8035857614479882688, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.00625
+      objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
       propertyPath: m_LightProbeUsage
       value: 0
@@ -30472,10 +30484,34 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[17]
       value: 
       objectReference: {fileID: 2100000, guid: 2e483c0029717174183bb541fa4ec511, type: 2}
+    - target: {fileID: -3542852092398272455, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.02326
+      objectReference: {fileID: 0}
+    - target: {fileID: -3542852092398272455, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00844
+      objectReference: {fileID: 0}
+    - target: {fileID: -3542852092398272455, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.00625
+      objectReference: {fileID: 0}
     - target: {fileID: -3195828791156449804, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
       propertyPath: m_Materials.Array.data[2]
       value: 
       objectReference: {fileID: 2100000, guid: 6d47a64d0064f6d42a59dfac92ec8df4, type: 2}
+    - target: {fileID: -2632854636670730587, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.03098
+      objectReference: {fileID: 0}
+    - target: {fileID: -2632854636670730587, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00163
+      objectReference: {fileID: 0}
+    - target: {fileID: -2632854636670730587, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.00865
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3b920e3421b0cdd47b3c0be61d2b67a6, type: 3}
       propertyPath: m_Name
       value: ConceptUnificationStage
