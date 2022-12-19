@@ -91,11 +91,6 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Black Blank
-    second: {fileID: 2100000, guid: 3e59338b7bc9d7a4fa052f84395f0161, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
       name: Black Blank.001
     second: {fileID: 2100000, guid: 8c03d91254582ff4286342fb880b4a86, type: 2}
   - first:
@@ -126,16 +121,6 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Boiler
-    second: {fileID: 2100000, guid: 1b4eae0f4aa284843ac7788dd09038c9, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Boiler.001
-    second: {fileID: 2100000, guid: 1b4eae0f4aa284843ac7788dd09038c9, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
       name: Buildings
     second: {fileID: 2100000, guid: a60712febe78081469011e4e1c2a722c, type: 2}
   - first:
@@ -143,16 +128,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Buildings.001
     second: {fileID: 2100000, guid: a60712febe78081469011e4e1c2a722c, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Bushes
-    second: {fileID: 2100000, guid: fe97109d147ac7a45a749f470b9ee5ec, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Bushes.001
-    second: {fileID: 2100000, guid: fe97109d147ac7a45a749f470b9ee5ec, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -171,6 +146,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: CU Prop Buildings
+    second: {fileID: 2100000, guid: cd99dd14ca11a78418d3d5937422fc6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: CU Streamers
     second: {fileID: 2100000, guid: 8c3e78a91adcaca498dfdcf7bedc5e59, type: 2}
   - first:
@@ -178,26 +158,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: CU Streamers.001
     second: {fileID: 2100000, guid: 8c3e78a91adcaca498dfdcf7bedc5e59, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: CUSpeaker
-    second: {fileID: 2100000, guid: 0a70671f239911c45928676d78056f76, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: CUSpeaker.001
-    second: {fileID: 2100000, guid: 0a70671f239911c45928676d78056f76, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Campfire
-    second: {fileID: 2100000, guid: cb998b81df2775a49b2fe91955e5da75, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Campfire.001
-    second: {fileID: 2100000, guid: cb998b81df2775a49b2fe91955e5da75, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -241,16 +201,6 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: GasPump
-    second: {fileID: 2100000, guid: c2be37bef08b24e44b94b400ed19a42b, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: GasPump.001
-    second: {fileID: 2100000, guid: c2be37bef08b24e44b94b400ed19a42b, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
       name: Glass
     second: {fileID: 2100000, guid: c53314f0e0122a9409ca94eb8f7a7b32, type: 2}
   - first:
@@ -258,11 +208,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Glitternote
     second: {fileID: 2100000, guid: 7283f3c8db5eb5a4fbd7d38bc53f920b, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Grass
-    second: {fileID: 2100000, guid: 66a01f0aa4862d448a9b4916bb9e3348, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -283,16 +228,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: Keyboard.001
     second: {fileID: 2100000, guid: 2e483c0029717174183bb541fa4ec511, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: LooneyBarrel_Diffuse
-    second: {fileID: 2100000, guid: 76a5ce8e6b46c2040b0b03a44ca416d6, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: LooneyBarrel_Diffuse.001
-    second: {fileID: 2100000, guid: 76a5ce8e6b46c2040b0b03a44ca416d6, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -318,16 +253,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: MainCU
     second: {fileID: 2100000, guid: f2f8323a6d1e712499d53b45e3aa2645, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Moonshine
-    second: {fileID: 2100000, guid: 457faca29eb39e247b92b09f021a424b, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Moonshine.001
-    second: {fileID: 2100000, guid: 457faca29eb39e247b92b09f021a424b, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -361,16 +286,6 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Rocks
-    second: {fileID: 2100000, guid: 64eaeda3c8f683245b6ef9279448c7f5, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Rocks.001
-    second: {fileID: 2100000, guid: 64eaeda3c8f683245b6ef9279448c7f5, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
       name: SThreeXManWall
     second: {fileID: 2100000, guid: c0183af3cc1b5ca4888b08baec1b36f4, type: 2}
   - first:
@@ -378,11 +293,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: SThreeXManWall.001
     second: {fileID: 2100000, guid: c0183af3cc1b5ca4888b08baec1b36f4, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Signs_Diffuse
-    second: {fileID: 2100000, guid: a11267206b0bbf446869251d4ea70a41, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -428,16 +338,6 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: TVGlass.001
     second: {fileID: 2100000, guid: 1de2d700b6a40fc41ba83ab0bd2a38b0, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Valence
-    second: {fileID: 2100000, guid: 57ac742282eb0e04d9dd05f6ced8a11a, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Valence.001
-    second: {fileID: 2100000, guid: 57ac742282eb0e04d9dd05f6ced8a11a, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
