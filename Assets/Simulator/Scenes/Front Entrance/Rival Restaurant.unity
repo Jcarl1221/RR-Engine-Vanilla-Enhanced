@@ -37998,6 +37998,20 @@ MonoBehaviour:
       - Mech
       attributes:
       - Scale
+    - name: 3-Stage Moon
+      description: 
+      price: 640
+      skins:
+      - Default
+      - Mech
+      - Var1
+      - Var2
+      - Var3
+      - Var4
+      - Var5
+      - Var6
+      attributes:
+      - Scale
     - name: Uncle Pappy
       description: 
       price: 640
