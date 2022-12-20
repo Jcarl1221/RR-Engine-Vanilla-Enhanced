@@ -59,6 +59,7 @@ public class UI_SidePanel : MonoBehaviour
     public GameObject areaLights;
     DynamicBone[] allDynamics;
     public UI_PlayRecord showPanelUI;
+    public UI_ShowtapeManager manager;
     public Static staticUI;
 
     bool hidepanels = false;
@@ -109,6 +110,22 @@ public class UI_SidePanel : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.BackQuote))
         {
             showPanelUI.pauseSong();
+        }
+        //Playback Keyboard Controls
+        if (!manager.recordMovements)
+        {
+            if (Input.GetKeyDown(KeyCode.Comma))
+            {
+                showPanelUI.FFSong(-1);
+            }
+            if (Input.GetKeyDown(KeyCode.Period))
+            {
+                showPanelUI.FFSong(1);
+            }
+            if (Input.GetKeyDown(KeyCode.L))
+            {
+                showPanelUI.FFSong(0);
+            }
         }
     }
 

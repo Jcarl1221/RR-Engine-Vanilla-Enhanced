@@ -91113,6 +91113,17 @@ Light:
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+--- !u!114 &1162892220 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1595808682013958733, guid: 7acf20c26d3308d4a933cbaf4a89948c, type: 3}
+  m_PrefabInstance: {fileID: 1165606972}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1165606973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb111eeef1573324a9bb57d5e185d14f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1165272919
 GameObject:
   m_ObjectHideFlags: 0
@@ -112609,6 +112620,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: manager
+      value: 
+      objectReference: {fileID: 1162892220}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: staticUI
       value: 
