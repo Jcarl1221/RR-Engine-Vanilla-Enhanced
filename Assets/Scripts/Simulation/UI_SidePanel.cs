@@ -40,6 +40,9 @@ public class UI_SidePanel : MonoBehaviour
     public int currentCamProfile = 0;
     public VolumeProfile[] camProfiles;
 
+    //Cam Test
+    public GameObject cameraFull;
+
     //Flow Controls
     int flowProfile = 0;
     int flowNumber = 0;
@@ -126,6 +129,18 @@ public class UI_SidePanel : MonoBehaviour
             {
                 showPanelUI.FFSong(0);
             }
+            //Camera Angle Playback Controls
+            if (Input.GetKeyDown(KeyCode.Alpha0))
+            {
+                cameraFull.SetActive(false);
+            }
+            if (Input.GetKeyDown(KeyCode.Alpha1))
+            {
+                cameraFull.SetActive(true);
+            }
+            //Repeat. If key code set in menu is pressed, set all cameras to false set new cam to true. Last cam is empty so when last is pressed no cams are active.
+            //Add a check for if it's actually playing? If no auto turn all off so player doesn't accidently do it.
+            //Make using a cam, freeze the player (Reference menu code), hide player, and hide flashlight. Hide live player. (Can still be toggled on with tabb so you can check timeline)
         }
     }
 
