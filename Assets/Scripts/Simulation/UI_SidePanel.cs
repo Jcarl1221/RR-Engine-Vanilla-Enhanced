@@ -68,10 +68,6 @@ public class UI_SidePanel : MonoBehaviour
     bool hidepanels = false;
 
     public float[] copyPasteValues = new float[8];
-
-
-    public bool flashStore;
-
     private void Awake()
     {
         StartCoroutine(AwakeCoroutine());
@@ -133,53 +129,6 @@ public class UI_SidePanel : MonoBehaviour
             {
                 showPanelUI.FFSong(0);
             }
-            //Camera Angle Playback Controls
-            if (Input.GetKeyDown(KeyCode.Alpha0))
-            {
-                cameraFull.SetActive(false);
-                //Show Panels when Player
-                hidepanels = !hidepanels;
-                this.transform.parent.localPosition += Vector3.one * 100;
-                showPanelUI.transform.parent.localPosition += Vector3.one * 100;
-
-                Player player = GameObject.Find("Player").GetComponent<Player>();
-                GameObject flashlight = GameObject.Find("Player/Main Camera/Point Light");
-                AudioListener audiolisten = GameObject.Find("Player/Main Camera").GetComponent<AudioListener>();
-                GameObject playermodel = GameObject.Find("Player/PlayerModel");
-                if (player != null)
-                {
-                    flashlight.SetActive(flashStore);
-                    player.enableFlashlight = true;
-                    audiolisten.enabled = true;
-                    player.playerState = Player.PlayerState.normal;
-                    playermodel.SetActive(true);
-                }
-            }
-            if (Input.GetKeyDown(KeyCode.Alpha1))
-            {
-                cameraFull.SetActive(true);
-                //Hide Panels when camera's active
-                this.transform.parent.localPosition -= Vector3.one * 100;
-                showPanelUI.transform.parent.localPosition -= Vector3.one * 100;
-
-                Player player = GameObject.Find("Player").GetComponent<Player>();
-                GameObject flashlight = GameObject.Find("Player/Main Camera/Point Light");
-                AudioListener audiolisten = GameObject.Find("Player/Main Camera").GetComponent<AudioListener>();
-                GameObject playermodel = GameObject.Find("Player/PlayerModel");
-                if (player != null)
-                {
-                    flashStore = flashlight.activeSelf;
-                    flashlight.SetActive(false);
-                    player.enableFlashlight = false;
-                    audiolisten.enabled = false;
-                    player.playerState = Player.PlayerState.frozenAllUnlock;
-                    playermodel.SetActive(false);
-                }
-            }
-            //Repeat. If key code set in menu is pressed, set all cameras to false set new cam to true. Last cam is empty so when last is pressed no cams are active.
-            //Add a check for if it's actually playing? If no auto turn all off so player doesn't accidently do it.
-            //Make using a cam, freeze the player (Reference menu code), hide player, and hide flashlight. Hide live player. (Can still be toggled on with tabb so you can check timeline)
-            //Make into it's own script. Attach this to cam holder object?
         }
     }
 
