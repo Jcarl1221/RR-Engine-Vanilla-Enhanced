@@ -31898,14 +31898,14 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 463901681}
-  m_LocalRotation: {x: 0.048414018, y: -0.000014692546, z: -0.00000042468312, w: 0.9988274}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0, y: 0.657, z: -0.18404818}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1762015249}
   m_RootOrder: -1
-  m_LocalEulerAnglesHint: {x: 0, y: -147.47, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &463901683
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -149215,6 +149215,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1752121579}
+  - component: {fileID: 1752121580}
   m_Layer: 0
   m_Name: In-Game Cameras
   m_TagString: Untagged
@@ -149250,6 +149251,47 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1752121580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752121578}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92e5be5eef4ce724a998dcb056da5d58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  showPanelUI: {fileID: 0}
+  manager: {fileID: 0}
+  sidepanel: {fileID: 0}
+  cameraFull: {fileID: 1762015248}
+  camList:
+  - camGroup: Default
+    cams:
+    - camHolder: {fileID: 0}
+      camName: Return to Game
+      keyPress: 27
+      Position: {x: 0, y: 0, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      Scale: {x: 0, y: 0, z: 0}
+      FOV: 0
+    - camHolder: {fileID: 0}
+      camName: Return to Game Pause
+      keyPress: 48
+      Position: {x: 0, y: 0, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      Scale: {x: 0, y: 0, z: 0}
+      FOV: 0
+    - camHolder: {fileID: 1762015248}
+      camName: Center Full
+      keyPress: 49
+      Position: {x: -5.836, y: 2.366, z: 1.775}
+      Rotation: {x: 354.82532, y: 135.22449, z: -0.00000021431687}
+      Scale: {x: 1.2456142, y: 1.2456139, z: 1.245614}
+      FOV: 60
+  camNum: 0
 --- !u!1 &1752167906
 GameObject:
   m_ObjectHideFlags: 0
@@ -151340,7 +151382,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1762015248}
-  m_LocalRotation: {x: -0.01719342, y: 0.92368484, z: 0.04173967, w: 0.38048458}
+  m_LocalRotation: {x: 0.0012464041, y: 0.9246242, z: -0.0030258766, w: 0.38086662}
   m_LocalPosition: {x: -5.836, y: 2.366, z: 1.775}
   m_LocalScale: {x: 1.2456142, y: 1.2456139, z: 1.245614}
   m_ConstrainProportionsScale: 0
@@ -151348,7 +151390,7 @@ Transform:
   - {fileID: 463901682}
   m_Father: {fileID: 1752121579}
   m_RootOrder: -1
-  m_LocalEulerAnglesHint: {x: -5.175, y: 135.225, z: 0}
+  m_LocalEulerAnglesHint: {x: 0.375, y: 135.225, z: 0}
 --- !u!1 &1765369081
 GameObject:
   m_ObjectHideFlags: 0
