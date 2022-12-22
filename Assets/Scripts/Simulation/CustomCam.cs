@@ -50,14 +50,14 @@ public class CustomCam : MonoBehaviour
             if (!manager.recordMovements)
             {
                 //Should Camera be On?
-                if (Input.GetKeyDown(keyBinder[camNum].cams[0].keyPress) | Input.GetKeyDown(keyBinder[camNum].cams[1].keyPress))
+                if (Input.GetKeyDown(camList[camNum].cams[0].keyPress) | Input.GetKeyDown(camList[camNum].cams[1].keyPress))
                 {
                     camOnToggle = false;
                     playCamToggle = false;
                 }
-                else if (Input.GetKeyDown(keyBinder[camNum].cams[2].keyPress)
+                else if (Input.GetKeyDown(camList[camNum].cams[2].keyPress))
                 {
-                    if (playCamToggle = false)
+                    if (playCamToggle == false)
                     {
                         //Store Player Status
                         flashStore = flashlight.activeSelf;
@@ -78,9 +78,9 @@ public class CustomCam : MonoBehaviour
             player.enableFlashlight = camOnToggle;
             audiolisten.enabled = camOnToggle;
             playermodel.SetActive(camOnToggle);
-            if (camOnToggle = true)
+            if (camOnToggle == true)
             {
-                if (panHideStart = false)
+                if (panHideStart == false)
                 {
                     sidepanel.hidepanels = true;
                     panHideStart = true;
