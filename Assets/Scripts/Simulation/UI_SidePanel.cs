@@ -40,8 +40,34 @@ public class UI_SidePanel : MonoBehaviour
     public int currentCamProfile = 0;
     public VolumeProfile[] camProfiles;
 
-    //Cam Test
-    public GameObject cameraFull;
+        //Cam Test
+    //Cams
+    public CamsGroups[] camList; //0 is always the pause button, 1 is always cam exit, others are cams to switch between
+    public int camNum = 0; //Which list of cams to use. 0 is Default
+    public bool camOnToggle = false;
+    public bool canCamRun = false;
+
+    //Start panel with cams off, but allow toggle
+    public bool panHideStart = false;
+
+
+    //Player Status Storage
+    public bool flashStore;
+    public bool panelStore;
+    public bool playCamToggle;
+
+
+    //
+    Player player;
+    GameObject flashlight;
+    AudioListener audiolisten;
+    GameObject playermodel;
+    bool refreshCams = false;
+    bool isEscape = false;
+    //Need to find an alternative to using different bools for toggles. This could get cluttered very fast. Probably combine into array?
+    //Might need to add comments to remember which does what though.
+
+        //Cam Test End
 
     //Flow Controls
     int flowProfile = 0;
@@ -65,7 +91,7 @@ public class UI_SidePanel : MonoBehaviour
     public UI_ShowtapeManager manager;
     public Static staticUI;
 
-    bool hidepanels = false;
+    public bool hidepanels = false; //only public for debugging cams rn
 
     public float[] copyPasteValues = new float[8];
     private void Awake()
@@ -114,22 +140,109 @@ public class UI_SidePanel : MonoBehaviour
         {
             showPanelUI.pauseSong();
         }
-        //Playback Keyboard Controls
-        if (!manager.recordMovements)
+        //Cam and Playback Keyboard Controls
+        if(canCamRun == false)
         {
-            if (Input.GetKeyDown(KeyCode.Comma))
+            player = GameObject.Find("Player").GetComponent<Player>();
+            flashlight = GameObject.Find("Player/Main Camera/Point Light");
+            audiolisten = GameObject.Find("Player/Main Camera").GetComponent<AudioListener>();
+            playermodel = GameObject.Find("Player/PlayerModel");
+            canCamRun = true;
+        }
+        else
+        {
+            if (player != null)
             {
-                showPanelUI.FFSong(-1);
-            }
-            if (Input.GetKeyDown(KeyCode.Period))
-            {
-                showPanelUI.FFSong(1);
-            }
-            if (Input.GetKeyDown(KeyCode.L))
-            {
-                showPanelUI.FFSong(0);
+                if (!manager.recordMovements)
+                {
+                    //Playback Controls
+                    if (Input.GetKeyDown(KeyCode.Comma))
+                    {
+                        showPanelUI.FFSong(-1);
+                    }
+                    if (Input.GetKeyDown(KeyCode.Period))
+                    {
+                        showPanelUI.FFSong(1);
+                    }
+                    if (Input.GetKeyDown(KeyCode.L))
+                    {
+                        showPanelUI.FFSong(0);
+                    }
+
+
+                    //Camera Controls
+
+                    //Should Camera be On?
+                    if (Input.GetKeyDown(camList[camNum].cams[0].keyPress))//Escape needs special rules. Otherwise it messes up pause and 
+                    {
+                        isEscape = true;
+                    }
+                    if (Input.GetKeyDown(camList[camNum].cams[0].keyPress) | Input.GetKeyDown(camList[camNum].cams[1].keyPress)) //Fix this causing Escape to not freeze player
+                    {
+                        refreshCams = true;
+
+                        camOnToggle = false;
+                        playCamToggle = false;
+                        camList[camNum].cams[2].camHolder.SetActive(false);
+                        flashlight.SetActive(flashStore); // Flashlight an Panel need special rules to store Player State
+
+                    }
+                    else if (Input.GetKeyDown(camList[camNum].cams[2].keyPress))
+                    {
+                        if (playCamToggle == false)
+                        {
+                            //Store Player Status
+                            flashStore = flashlight.activeSelf;//Oversight hitting 0 twice without hitting one will revert to old flash state. fix this
+                            //panelStore = hidepanels; //work on this when redoing tab
+                            refreshCams = true;
+                            playCamToggle = true;
+                        }
+                        camOnToggle = true;
+                        flashlight.SetActive(false); // Flashlight an Panel need special rules to store Player State
+                        camList[camNum].cams[2].camHolder.SetActive(true);
+                    }
+
+                }
+                //Recording check also turns off cams
+                else
+                {
+                    camOnToggle = false;
+                }
+                //Freeze and Hide Player/Panels when on Cams
+                if (refreshCams == true)
+                {
+                    player.enableFlashlight = !camOnToggle;
+                    audiolisten.enabled = !camOnToggle;
+                    playermodel.SetActive(!camOnToggle);
+                    refreshCams = false;
+                }
+                
+                if (camOnToggle == true)
+                {
+                    if (panHideStart == false)
+                    {
+                        //hidepanels = true;
+                        //this.transform.parent.localPosition -= Vector3.one * 100;
+                        //showPanelUI.transform.parent.localPosition -= Vector3.one * 100; //I need to make panels hide, then toggle if clicked after. Then return to original statewhen exiting cams. Maybe get original position thenstore and restore?
+                        panHideStart = true;
+                    }
+                    if (isEscape != true) //Currently hitting Escape in cams sometimes softlocks you :( I think it's some sort of timing conflict with the pause menu? Forcing the pause menu to be active when this happens fixes it.
+                    {
+                        player.playerState = Player.PlayerState.frozenAllUnlock;
+                    }
+                }
+                else
+                {
+                    if (isEscape != true)
+                    {
+                        player.playerState = Player.PlayerState.normal;
+                    }
+                    //hidepanels = panelStore; //Rewrite all of this to work with the original toggle code.
+                    panHideStart = false;
+                }
             }
         }
+        
     }
 
     public void Upperlights(int input)
@@ -966,5 +1079,23 @@ public class UI_SidePanel : MonoBehaviour
         }
         FlowUpdate();
         yield return null;
+    }
+    [System.Serializable]
+    public class CamsGroups
+    {
+        public string camGroup;
+        public Cams[] cams;
+    }
+
+    [System.Serializable]
+    public class Cams
+    {
+        public GameObject camHolder;
+        public string camName;
+        public KeyCode keyPress;
+        public Vector3 Position;
+        public Vector3 Rotation;
+        public Vector3 Scale;
+        public int FOV;
     }
 }

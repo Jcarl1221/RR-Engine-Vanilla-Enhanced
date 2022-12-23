@@ -114000,6 +114000,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1352871046}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: camProfiles.Array.size
       value: 13
       objectReference: {fileID: 0}
@@ -114051,6 +114055,50 @@ PrefabInstance:
       propertyPath: camProfiles.Array.data[12]
       value: 
       objectReference: {fileID: 11400000, guid: 7f1e4f4d65ac060429027708d25bd563, type: 2}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[2].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[0].camName
+      value: Pause
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[1].camName
+      value: End
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[2].camName
+      value: Center Full
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[0].keyPress
+      value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[1].keyPress
+      value: 48
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[2].keyPress
+      value: 49
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[0].camHolder
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[1].camHolder
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[2].camHolder
+      value: 
+      objectReference: {fileID: 1762015248}
     - target: {fileID: 4389269857023824211, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: m_SizeDelta.x
       value: 391.3
@@ -149215,7 +149263,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1752121579}
-  - component: {fileID: 1752121580}
   m_Layer: 0
   m_Name: In-Game Cameras
   m_TagString: Untagged
@@ -149251,47 +149298,6 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1752121580
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1752121578}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 92e5be5eef4ce724a998dcb056da5d58, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  showPanelUI: {fileID: 0}
-  manager: {fileID: 0}
-  sidepanel: {fileID: 0}
-  cameraFull: {fileID: 1762015248}
-  camList:
-  - camGroup: Default
-    cams:
-    - camHolder: {fileID: 0}
-      camName: Return to Game
-      keyPress: 27
-      Position: {x: 0, y: 0, z: 0}
-      Rotation: {x: 0, y: 0, z: 0}
-      Scale: {x: 0, y: 0, z: 0}
-      FOV: 0
-    - camHolder: {fileID: 0}
-      camName: Return to Game Pause
-      keyPress: 48
-      Position: {x: 0, y: 0, z: 0}
-      Rotation: {x: 0, y: 0, z: 0}
-      Scale: {x: 0, y: 0, z: 0}
-      FOV: 0
-    - camHolder: {fileID: 1762015248}
-      camName: Center Full
-      keyPress: 49
-      Position: {x: -5.836, y: 2.366, z: 1.775}
-      Rotation: {x: 354.82532, y: 135.22449, z: -0.00000021431687}
-      Scale: {x: 1.2456142, y: 1.2456139, z: 1.245614}
-      FOV: 60
-  camNum: 0
 --- !u!1 &1752167906
 GameObject:
   m_ObjectHideFlags: 0
