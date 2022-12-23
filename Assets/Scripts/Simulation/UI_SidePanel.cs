@@ -62,8 +62,10 @@ public class UI_SidePanel : MonoBehaviour
     GameObject flashlight;
     AudioListener audiolisten;
     GameObject playermodel;
+    GameObject pause;
     bool refreshCams = false;
     bool isEscape = false;
+    bool escapeToggle = false;
     //Need to find an alternative to using different bools for toggles. This could get cluttered very fast. Probably combine into array?
     //Might need to add comments to remember which does what though.
 
@@ -143,7 +145,8 @@ public class UI_SidePanel : MonoBehaviour
         //Cam and Playback Keyboard Controls
         if(canCamRun == false)
         {
-            player = GameObject.Find("Player").GetComponent<Player>();
+            player = GameObject.Find("Player").GetComponent<Player>(); //Move these to onAwake? should be able to find as character would already exsist.
+            pause = GameObject.Find("Player/Player UI/Pause Menu");
             flashlight = GameObject.Find("Player/Main Camera/Point Light");
             audiolisten = GameObject.Find("Player/Main Camera").GetComponent<AudioListener>();
             playermodel = GameObject.Find("Player/PlayerModel");
@@ -226,7 +229,7 @@ public class UI_SidePanel : MonoBehaviour
                         //showPanelUI.transform.parent.localPosition -= Vector3.one * 100; //I need to make panels hide, then toggle if clicked after. Then return to original statewhen exiting cams. Maybe get original position thenstore and restore?
                         panHideStart = true;
                     }
-                    if (isEscape != true) //Currently hitting Escape in cams sometimes softlocks you :( I think it's some sort of timing conflict with the pause menu? Forcing the pause menu to be active when this happens fixes it.
+                    if (isEscape != true)
                     {
                         player.playerState = Player.PlayerState.frozenAllUnlock;
                     }
@@ -236,8 +239,17 @@ public class UI_SidePanel : MonoBehaviour
                     if (isEscape != true)
                     {
                         player.playerState = Player.PlayerState.normal;
+                        escapeToggle = false;//Force pause on Escape pt 1
                     }
-                    //hidepanels = panelStore; //Rewrite all of this to work with the original toggle code.
+                    else
+                    {
+                        if (escapeToggle == false) //Force pause on Escape pt 2. You need the toggle, so you can actually exit the window
+                        {
+                            pause.SetActive(true);
+                            escapeToggle = true;
+                        }
+                    }
+                    //hidepanels = panelStore; //Rewrite all of this to work with the original flip flop code.
                     panHideStart = false;
                 }
             }
