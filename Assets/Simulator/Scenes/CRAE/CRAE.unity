@@ -84675,7 +84675,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1091117323}
   m_Layer: 0
-  m_Name: Chuck Side Full
+  m_Name: Chuck Side Full Alt 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -109290,7 +109290,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1169080212}
   m_Layer: 0
-  m_Name: Pasq Side Full
+  m_Name: Pasq Side Full Alt 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -114056,11 +114056,47 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: 7f1e4f4d65ac060429027708d25bd563, type: 2}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].camGroup
+      value: Default
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: camList.Array.data[0].cams.Array.size
-      value: 3
+      value: 11
       objectReference: {fileID: 0}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: camList.Array.data[0].cams.Array.data[2].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[3].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[4].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[5].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[6].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[7].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[8].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[9].FOV
+      value: 60
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[10].FOV
       value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
@@ -114076,8 +114112,40 @@ PrefabInstance:
       value: Center Full
       objectReference: {fileID: 0}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[3].camName
+      value: Full Alt 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[4].camName
+      value: Full Alt 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[5].camName
+      value: Chuck Stage
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[6].camName
+      value: Center Stage
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[7].camName
+      value: Pasqually Stage
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[8].camName
+      value: Wink Closeup
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[9].camName
+      value: Center Stage Alt 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: camList.Array.data[0].cams.Array.data[0].keyPress
       value: 27
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[10].camName
+      value: Center Stage Alt 2
       objectReference: {fileID: 0}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: camList.Array.data[0].cams.Array.data[1].keyPress
@@ -114088,8 +114156,40 @@ PrefabInstance:
       value: 49
       objectReference: {fileID: 0}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[3].keyPress
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[4].keyPress
+      value: 51
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[5].keyPress
+      value: 52
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[6].keyPress
+      value: 53
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[7].keyPress
+      value: 54
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[8].keyPress
+      value: 55
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[9].keyPress
+      value: 56
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: camList.Array.data[0].cams.Array.data[0].camHolder
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[10].keyPress
+      value: 57
       objectReference: {fileID: 0}
     - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: camList.Array.data[0].cams.Array.data[1].camHolder
@@ -114099,6 +114199,38 @@ PrefabInstance:
       propertyPath: camList.Array.data[0].cams.Array.data[2].camHolder
       value: 
       objectReference: {fileID: 1762015248}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[3].camHolder
+      value: 
+      objectReference: {fileID: 1091117322}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[4].camHolder
+      value: 
+      objectReference: {fileID: 1169080211}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[5].camHolder
+      value: 
+      objectReference: {fileID: 2118222447}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[6].camHolder
+      value: 
+      objectReference: {fileID: 1071421308}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[7].camHolder
+      value: 
+      objectReference: {fileID: 454861949}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[8].camHolder
+      value: 
+      objectReference: {fileID: 1265444658}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[9].camHolder
+      value: 
+      objectReference: {fileID: 362696093}
+    - target: {fileID: 4389269856851502467, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
+      propertyPath: camList.Array.data[0].cams.Array.data[10].camHolder
+      value: 
+      objectReference: {fileID: 236674369}
     - target: {fileID: 4389269857023824211, guid: 7317c0414aa0345428649f966e7f42b6, type: 3}
       propertyPath: m_SizeDelta.x
       value: 391.3
@@ -149282,8 +149414,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1091117323}
   - {fileID: 1762015249}
+  - {fileID: 1091117323}
   - {fileID: 1169080212}
   - {fileID: 2118222448}
   - {fileID: 856494878}
