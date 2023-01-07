@@ -187,7 +187,7 @@ public class UI_SidePanel : MonoBehaviour
                         camOnToggle = false;
                         playCamToggle = false;
                         camList[camNum].cams[2].camHolder.SetActive(false);
-                        flashlight.SetActive(flashStore); // Flashlight an Panel need special rules to store Player State
+                        flashlight.SetActive(flashStore); // Flashlight and Panel need special rules to store Player State
 
                     }
                     else if (Input.GetKeyDown(camList[camNum].cams[2].keyPress))
@@ -196,7 +196,7 @@ public class UI_SidePanel : MonoBehaviour
                         {
                             //Store Player Status
                             flashStore = flashlight.activeSelf;//Oversight hitting 0 twice without hitting one will revert to old flash state. fix this
-                            //panelStore = hidepanels; //work on this when redoing tab
+                            //panelStore = hidepanels; //work on this when redoing tab. Also make it so that it's only hid once when initially entering or switching cams. But if toggled while on cams new state is stored to be that?
                             refreshCams = true;
                             playCamToggle = true;
                         }
@@ -207,7 +207,7 @@ public class UI_SidePanel : MonoBehaviour
 
                 }
                 //Recording check also turns off cams
-                else
+                else //Need to add something to prevent getting stuck on cams if you click to start recording. Maybe add another check to see if any windows for recording have been opened. (Switches back when on select play or record menu.
                 {
                     camOnToggle = false;
                 }
@@ -236,7 +236,7 @@ public class UI_SidePanel : MonoBehaviour
                 }
                 else
                 {
-                    if (isEscape != true)
+                    if (isEscape != true) //Need to fix hitting escape always turning off flashlight.
                     {
                         player.playerState = Player.PlayerState.normal;
                         escapeToggle = false;//Force pause on Escape pt 1
