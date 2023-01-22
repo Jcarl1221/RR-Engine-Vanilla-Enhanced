@@ -399,7 +399,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -3336,10 +3336,10 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 2.1166952
-  MaxDistance: 21.4
-  Pan2D: 1
-  rolloffMode: 1
+  MinDistance: 4.76
+  MaxDistance: 29.39
+  Pan2D: 0
+  rolloffMode: 2
   BypassEffects: 0
   BypassListenerEffects: 0
   BypassReverbZones: 0
@@ -3347,23 +3347,23 @@ AudioSource:
     serializedVersion: 2
     m_Curve:
     - serializedVersion: 3
-      time: 0
-      value: 1
+      time: 0.29840994
+      value: 1.0051651
       inSlope: 0
       outSlope: 0
       tangentMode: 0
       weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
+      inWeight: 0
+      outWeight: 0
     - serializedVersion: 3
       time: 1
       value: 0
-      inSlope: 0
-      outSlope: 0
+      inSlope: -0.15997875
+      outSlope: -0.15997875
       tangentMode: 0
       weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
+      inWeight: 0.42800248
+      outWeight: 0
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
@@ -3387,12 +3387,30 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
+      value: 0.4262899
+      inSlope: -0.10439016
+      outSlope: -0.10439016
       tangentMode: 0
       weightedMode: 0
       inWeight: 0.33333334
+      outWeight: 0.34909478
+    - serializedVersion: 3
+      time: 0.59029096
+      value: 0.27247733
+      inSlope: -0.5058774
+      outSlope: -0.5058774
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.24943614
+      outWeight: 0.41764405
+    - serializedVersion: 3
+      time: 1
+      value: 0.054463714
+      inSlope: -0.23475228
+      outSlope: -0.23475228
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.27570075
       outWeight: 0.33333334
     m_PreInfinity: 2
     m_PostInfinity: 2
@@ -3420,12 +3438,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1069192593}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.3, y: -0.488, z: 0.84}
+  m_LocalPosition: {x: 6.3699994, y: -0.48800004, z: -9.33}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 559805929}
-  m_RootOrder: 3
+  m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1155113444
 GameObject:
