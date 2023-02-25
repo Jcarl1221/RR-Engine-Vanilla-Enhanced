@@ -1865,7 +1865,7 @@ GameObject:
   - component: {fileID: 34207875}
   - component: {fileID: 34207874}
   m_Layer: 0
-  m_Name: Point Light (19)
+  m_Name: Point Light (14)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11172,7 +11172,7 @@ GameObject:
   - component: {fileID: 156362054}
   - component: {fileID: 156362053}
   m_Layer: 0
-  m_Name: Point Light (20)
+  m_Name: Point Light (26)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30284,7 +30284,7 @@ GameObject:
   - component: {fileID: 428058906}
   - component: {fileID: 428058905}
   m_Layer: 0
-  m_Name: Point Light (21)
+  m_Name: Point Light (27)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -43450,7 +43450,7 @@ GameObject:
   - component: {fileID: 621882579}
   - component: {fileID: 621882578}
   m_Layer: 0
-  m_Name: Point Light (14)
+  m_Name: Point Light (17)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -55425,7 +55425,7 @@ GameObject:
   - component: {fileID: 766691310}
   - component: {fileID: 766691309}
   m_Layer: 0
-  m_Name: Point Light (17)
+  m_Name: Point Light (22)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -76070,7 +76070,7 @@ GameObject:
   - component: {fileID: 1026527752}
   - component: {fileID: 1026527751}
   m_Layer: 0
-  m_Name: Point Light (30)
+  m_Name: Point Light (24)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -76318,7 +76318,7 @@ GameObject:
   - component: {fileID: 1026661639}
   - component: {fileID: 1026661638}
   m_Layer: 0
-  m_Name: Point Light (12)
+  m_Name: Point Light (15)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -80504,7 +80504,7 @@ GameObject:
   - component: {fileID: 1070610706}
   - component: {fileID: 1070610705}
   m_Layer: 0
-  m_Name: Point Light (32)
+  m_Name: Point Light (34)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -85286,7 +85286,7 @@ GameObject:
   - component: {fileID: 1120222479}
   - component: {fileID: 1120222478}
   m_Layer: 0
-  m_Name: Point Light (22)
+  m_Name: Point Light (28)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -110058,7 +110058,7 @@ GameObject:
   - component: {fileID: 1202389221}
   - component: {fileID: 1202389220}
   m_Layer: 0
-  m_Name: Point Light (18)
+  m_Name: Point Light (23)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -120732,7 +120732,7 @@ GameObject:
   - component: {fileID: 1350013994}
   - component: {fileID: 1350013993}
   m_Layer: 0
-  m_Name: Point Light (25)
+  m_Name: Point Light (32)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -122279,7 +122279,7 @@ GameObject:
   - component: {fileID: 1368669017}
   - component: {fileID: 1368669016}
   m_Layer: 0
-  m_Name: Point Light (28)
+  m_Name: Point Light (33)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -130219,7 +130219,7 @@ GameObject:
   - component: {fileID: 1479765026}
   - component: {fileID: 1479765025}
   m_Layer: 0
-  m_Name: Point Light (16)
+  m_Name: Point Light (21)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -140154,7 +140154,7 @@ GameObject:
   - component: {fileID: 1615893482}
   - component: {fileID: 1615893481}
   m_Layer: 0
-  m_Name: Point Light (29)
+  m_Name: Point Light (18)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -145828,7 +145828,7 @@ GameObject:
   - component: {fileID: 1699826597}
   - component: {fileID: 1699826596}
   m_Layer: 0
-  m_Name: Point Light (27)
+  m_Name: Point Light (25)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -151720,7 +151720,7 @@ GameObject:
   - component: {fileID: 1765632729}
   - component: {fileID: 1765632728}
   m_Layer: 0
-  m_Name: Point Light (26)
+  m_Name: Point Light (20)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -153917,7 +153917,7 @@ GameObject:
   - component: {fileID: 1792892677}
   - component: {fileID: 1792892676}
   m_Layer: 0
-  m_Name: Point Light (13)
+  m_Name: Point Light (16)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -156444,7 +156444,7 @@ GameObject:
   - component: {fileID: 1806488915}
   - component: {fileID: 1806488914}
   m_Layer: 0
-  m_Name: Point Light (15)
+  m_Name: Point Light (19)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -170664,7 +170664,7 @@ GameObject:
   - component: {fileID: 2006725753}
   - component: {fileID: 2006725752}
   m_Layer: 0
-  m_Name: Point Light (24)
+  m_Name: Point Light (31)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -173913,7 +173913,7 @@ GameObject:
   - component: {fileID: 2064834067}
   - component: {fileID: 2064834066}
   m_Layer: 0
-  m_Name: Point Light (31)
+  m_Name: Point Light (30)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -177172,7 +177172,7 @@ GameObject:
   - component: {fileID: 2105755318}
   - component: {fileID: 2105755317}
   m_Layer: 0
-  m_Name: Point Light (23)
+  m_Name: Point Light (29)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
