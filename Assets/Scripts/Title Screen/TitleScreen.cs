@@ -293,7 +293,7 @@ public class TitleScreen : MonoBehaviour
             }
             else
             {
-                sceneLoadCache = "Title RR";
+                sceneLoadCache = "RR Title Screen";
                 fadeWhichWay = true;
             }
         }
