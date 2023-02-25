@@ -12238,7 +12238,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: v.1.63 - 2022 The 64th Gamer
+  m_text: '1.62.2 - Vanilla Enhanced 0.4
+
+    - The 64th Gamer and EnderSkippy'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: bb19ab1a3c92c7c49b5e4d72d86885de, type: 2}
   m_sharedMaterial: {fileID: -8558556915252484411, guid: bb19ab1a3c92c7c49b5e4d72d86885de, type: 2}

@@ -451,7 +451,7 @@ MonoBehaviour:
   m_EndLength: 0
   m_EndOffset: {x: 0, y: 0, z: 0}
   m_Gravity: {x: 0.01, y: 0, z: 0}
-  m_Force: {x: 0.01, y: 0, z: -0.008}
+  m_Force: {x: 0.01, y: 0, z: 0}
   m_BlendWeight: 1
   m_Colliders: []
   m_Exclusions: []
