@@ -36,7 +36,9 @@ public class Character_Valves : MonoBehaviour
     [Header("Special State")]
     public SpecialState specialState = SpecialState.off;
     public int headOutBit;
+    public bool headOutDrawer;
     public int headInBit;
+    public bool headInDrawer;
 
     [Header("Flows")]
     public float PSIScale = 1;
@@ -530,7 +532,14 @@ public class Character_Valves : MonoBehaviour
         //Check which bit
         if (e == 0)
         {
-            state = this.bitChart.topDrawer[headOutBit - 1];
+            if (headOutDrawer == false)
+            {
+                state = this.bitChart.topDrawer[headOutBit - 1];
+            }
+            else
+            {
+                state = this.bitChart.bottomDrawer[headOutBit - 1];
+            }
             if (state)
             {
                 nothing = false;
@@ -551,7 +560,14 @@ public class Character_Valves : MonoBehaviour
         }
         else
         {
-            state = this.bitChart.topDrawer[headInBit - 1];
+            if (headInDrawer == false)
+            {
+                state = this.bitChart.topDrawer[headInBit - 1];
+            }
+            else
+            {
+                state = this.bitChart.bottomDrawer[headInBit - 1];
+            }
             if (state)
             {
                 nothing = false;
