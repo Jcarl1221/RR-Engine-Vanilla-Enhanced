@@ -88,7 +88,7 @@ public class UI_SidePanel : MonoBehaviour
         }
         AudioSource gg = GameObject.Find("GlobalAudio").GetComponent<AudioSource>();
         soundvolumeText.GetComponent<Text>().text = Mathf.Ceil(gg.volume * 100).ToString();
-
+        PSIChange(0);
     }
 
     public void Update()
