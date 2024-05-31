@@ -12,19 +12,19 @@ EditorBuildSettings:
     path: Assets/Scenes/Title RR/Title RR.unity
     guid: 9b438a3370aa5164286652e843532b8e
   - enabled: 0
-    path: Assets/Simulator/Scenes/Studio C/Studio C.unity
+    path: Assets/Simulator/Scenes/Old Scenes/Studio C/Studio C.unity
     guid: 3364b79dfa5a03748a1d9cc8d712b52a
   - enabled: 0
-    path: Assets/Simulator/Scenes/Front Entrance/Rival Restaurant.unity
+    path: Assets/Simulator/Scenes/Old Scenes/Front Entrance/Rival Restaurant.unity
     guid: f05fee96a9c3def4983b0e1ef48419ad
   - enabled: 0
-    path: Assets/Simulator/Scenes/CRAE/CRAE.unity
+    path: Assets/Simulator/Scenes/Old Scenes/CRAE/CRAE.unity
     guid: 30f8d1eb8cf4afe4a919fd1c65281a2a
   - enabled: 0
-    path: Assets/Simulator/Scenes/CYBERS/CYBERS.unity
+    path: Assets/Simulator/Scenes/Old Scenes/CYBERS/CYBERS.unity
     guid: 086d72e9f31166b4db12584339b1221b
   - enabled: 0
-    path: Assets/Simulator/Scenes/Kooser/Kooser.unity
+    path: Assets/Simulator/Scenes/Old Scenes/Kooser/Kooser.unity
     guid: 3b1139bd162f63e4dbc419c15e93355b
   - enabled: 1
     path: Assets/Scenes/Bit Crusher/Bit Crusher.unity
@@ -53,6 +53,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Simulator/Scenes/Maps/MAP AAM Default/MAP AAM Default.unity
     guid: 44ca2891f773e5a45aa4158907e7514a
+  - enabled: 1
+    path: Assets/Simulator/Scenes/Editor Maps/CRAE.unity
+    guid: 6db44aa423ed48941b188bbc513523af
+  - enabled: 1
+    path: Assets/Simulator/Scenes/Editor Maps/Studio C.unity
+    guid: a98d6f7f857dd8247bcaeb2e2f0ea298
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 1ad4485362b30e14db989c88e5cdf70e, type: 2}
     Unity.XR.OpenVR.Settings: {fileID: 11400000, guid: 396d6d3e9c771e24ea59ebd25ab84624, type: 2}
