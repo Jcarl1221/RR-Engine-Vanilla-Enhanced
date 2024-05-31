@@ -54,11 +54,17 @@ EditorBuildSettings:
     path: Assets/Simulator/Scenes/Maps/MAP AAM Default/MAP AAM Default.unity
     guid: 44ca2891f773e5a45aa4158907e7514a
   - enabled: 1
+    path: Assets/Simulator/Scenes/Maps/MAP Tully/MAP Tully.unity
+    guid: 4d866fc1b73cd764fbd435db4e9155ae
+  - enabled: 1
     path: Assets/Simulator/Scenes/Editor Maps/CRAE.unity
     guid: 6db44aa423ed48941b188bbc513523af
   - enabled: 1
     path: Assets/Simulator/Scenes/Editor Maps/Studio C.unity
     guid: a98d6f7f857dd8247bcaeb2e2f0ea298
+  - enabled: 1
+    path: Assets/Simulator/Scenes/Editor Maps/CYBERS.unity
+    guid: 044e6e3dc4ad71e478ff53de1ac1dd89
   m_configObjects:
     Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 1ad4485362b30e14db989c88e5cdf70e, type: 2}
     Unity.XR.OpenVR.Settings: {fileID: 11400000, guid: 396d6d3e9c771e24ea59ebd25ab84624, type: 2}
